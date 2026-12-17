@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!impact.py
+!examples/
+!examples/**/
+!examples/**/shop/money.py
+!examples/**/shop/dashboard.py
+!examples/**/shop/invoice.py
+!examples/**/tests/test_dashboard.py
+!examples/**/tests/test_invoice.py
+!examples/**/tests/test_labels.py

@@ -16,3 +16,7 @@ Use `python impact.py BEFORE AFTER` with two local source directories. Point eac
 ## Next development milestone
 
 Track imported symbols and add optional local test-coverage input to narrow the candidate tests while retaining dependency paths.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
